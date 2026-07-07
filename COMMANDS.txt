@@ -1,0 +1,5 @@
+npm run install:all
+Copy-Item server\.env.example server\.env
+npm run seed:lpu --prefix server
+npm run server
+npm run client
