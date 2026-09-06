@@ -4,7 +4,7 @@ MERN stack application — **MongoDB**, **Express**, **React**, **Node.js**.
 
 Use this guide to set up the project on your machine after cloning or downloading it.
 
----
+--
 
 ## Prerequisites
 
